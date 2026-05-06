@@ -1,0 +1,7 @@
+# AI Computer Vision with MoonDream
+
+moondream>=1.0.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+bottle>=0.12.25
+requests>=2.31.0

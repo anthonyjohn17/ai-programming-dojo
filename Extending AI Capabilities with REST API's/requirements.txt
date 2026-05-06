@@ -1,0 +1,5 @@
+# Extending AI Capabilities with REST APIs
+# rest-ai-functions.py imports the local module func.py (no pip package).
+
+ollama>=0.3.0
+requests>=2.31.0

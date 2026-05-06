@@ -1,0 +1,6 @@
+# Intro to AI LLM Systems with Ollama and Python
+
+beautifulsoup4>=4.12.0
+bottle>=0.12.25
+ollama>=0.3.0
+requests>=2.31.0

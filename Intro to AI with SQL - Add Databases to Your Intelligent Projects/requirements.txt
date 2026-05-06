@@ -1,0 +1,6 @@
+# Intro to AI with SQL — Add Databases to Your Intelligent Projects
+
+bottle>=0.12.25
+ollama>=0.3.0
+openai>=1.30.0
+requests>=2.31.0
